@@ -6,3 +6,6 @@
 - [quizlet](https://quizlet.com/pt-br)
 
 ## Apresentações
+
+
+## Comparação
