@@ -6,7 +6,7 @@
 - [quizlet](https://quizlet.com/pt-br)
 - [brainly](https://brainly.com.br/)
 - [Casa das Questões](https://acasadasquestoes.com.br/painel)
-- [TEC Concursos] (https://www.tecconcursos.com.br/)
+- [TEC Concursos](https://www.tecconcursos.com.br/)
 
 ## Apresentações
 
