@@ -17,7 +17,7 @@
 **geral**
 
 | App | 
-| : -- |
+| :-- |
 | Kahoot |
 | Quizlet |
 | Brainly |
@@ -32,7 +32,7 @@
 **do ponto de vista do professor**
 
 | App | 
-| : -- |
+| :-- |
 | Kahoot |
 | Quizlet |
 | Brainly |
@@ -47,7 +47,7 @@
 **do ponto de vista do aluno**
 
 | App | 
-| : -- |
+| :-- |
 | Kahoot |
 | Quizlet |
 | Brainly |
