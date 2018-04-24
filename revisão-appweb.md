@@ -7,6 +7,7 @@
 - [brainly](https://brainly.com.br/)
 - [Casa das Questões](https://acasadasquestoes.com.br/painel)
 - [TEC Concursos](https://www.tecconcursos.com.br/)
+- [Quizizz](https://quizizz.com/)
 
 ## Apresentações
 
